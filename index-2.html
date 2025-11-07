@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Slime Rancher - Site</title>
+  <!-- Link do Bootstrap 5.3 -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Link para o estilo personalizado -->
+  <link rel="stylesheet" href="style-2.css">
+  <link rel="icon" type="image/png" href="images/slimeicon.webp">
+</head>
+
+<body>
+
+  <!-- Cabeçalho e Menu de Navegação -->
+  <header>
+    <div class="logo">Slime Rancher</div>
+    <nav>
+
+      
+      <a href="#gallery">Galeria</a>
+      <a href="#midia">Trailer</a>
+      <a href="mapas.html" target="_self">Mapas</a>
+      <a href="info_slime.html" target="_self">🌌 Slimepédia - Slime Rancher 1</a>
+      <a href="info_slime-2.html" target="_self">🌌 Slimepédia - Slime Rancher 2</a>
+    </nav>
+  </header>
+
+  <!-- Seção do Carrossel com fundo destacado -->
+  <!-- 🚀 Carrossel -->
+  <div id="carouselExampleSlidesOnly" class="carousel slide" data-bs-ride="carousel">
+    <div class="carousel-inner">
+      <div class="carousel-item active">
+        <img src="images/capa1.jpg" class="d-block w-100" alt="Imagem 1">
+      </div>
+      <div class="carousel-item">
+        <img src="images/capa2.jpg" class="d-block w-100" alt="Imagem 2">
+      </div>
+      <div class="carousel-item">
+        <img src="images/warning.jpg" class="d-block w-100" alt="Imagem 3">
+      </div>
+    </div>
+  </div>
+
+
+
+  <section id="info">
+    <DIV class="lore">
+      <div class="titulo">
+
+      </div>
+      <div>
+
+
+
+      </div>
+      <DIV>
+  </section>
+  <section class="sec-lore">
+    <div class="container-lore">
+      <div class="imagem-lado">
+        <img src="images/BEATRICE.png" alt="Imagem do Slime Rancher" />
+      </div>
+      <div class="texto-lado">
+        <h2 class="titulo">A Lore de Slime Rancher</h2>
+        <p>
+          Slime Rancher é um jogo de exploração e simulação onde os jogadores assumem o papel de Beatrix LeBeau, uma
+          jovem rancher (fazendeira) que viaja para um planeta distante chamado "Far, Far Range" para viver sua vida
+          cuidando de slimes — criaturas fofas e gelatinosa com diversos poderes e características.
+          <br><br>
+          O jogo se passa no futuro, em um universo onde a tecnologia permitiu a colonização de novos planetas, e a
+          agricultura de slimes se tornou uma grande indústria. Beatrix chega a um planeta vasto e selvagem, onde
+          encontra uma variedade de slimes, desde os comuns até espécies raras e misteriosas. Ela se dedica a construir
+          sua própria fazenda de slimes, capturando, alimentando e criando essas criaturas para coletar "plorts", que
+          são substâncias que os slimes excretam. Esses plorts podem ser vendidos no mercado intergaláctico para gerar
+          lucros, e com o tempo, Beatrix constrói sua própria operação de rancho no Far, Far Range.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <section class="video-section">
+  <h2 id="midia" class="video-title">Trailer Slime Rancher</h2>
+  <div class="video-container">
+    <iframe 
+      src="https://www.youtube.com/embed/oOL-dsa79Xs?si=q9FT9UATLNbWIOCj" 
+      title="Trailer Slime Rancher"
+      frameborder="0"
+      allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+      referrerpolicy="strict-origin-when-cross-origin"
+      allowfullscreen>
+    </iframe>
+  </div>
+</section>
+
+
+  <div id="gallery" class="text-center mb-4 mt-5">
+    <h1 class="fw-bold">Minha Galeria</h1>
+
+  </div>
+
+  <section class="gallery container">
+    <div class="gallery-row">
+      <img src="images/p1.jpg" class="gallery-img" alt="Imagem 1" data-bs-toggle="modal" data-bs-target="#imagemModal"
+        data-bs-img="images/p1.jpg">
+      <img src="images/p2.jpg" class="gallery-img" alt="Imagem 2" data-bs-toggle="modal" data-bs-target="#imagemModal"
+        data-bs-img="images/p2.jpg">
+      <img src="images/p3.jpg" class="gallery-img" alt="Imagem 3" data-bs-toggle="modal" data-bs-target="#imagemModal"
+        data-bs-img="images/p3.jpg">
+      <img src="images/p4.jpg" class="gallery-img" alt="Imagem 4" data-bs-toggle="modal" data-bs-target="#imagemModal"
+        data-bs-img="images/p4.jpg">
+      <img src="images/p5.jpg" class="gallery-img" alt="Imagem 5" data-bs-toggle="modal" data-bs-target="#imagemModal"
+        data-bs-img="images/p5.jpg">
+      <img src="images/p6.jpg" class="gallery-img" alt="Imagem 6" data-bs-toggle="modal" data-bs-target="#imagemModal"
+        data-bs-img="images/p6.jpg">
+      <img src="images/p7.jpg" class="gallery-img" alt="Imagem 7" data-bs-toggle="modal" data-bs-target="#imagemModal"
+        data-bs-img="images/p7.jpg">
+      <img src="images/p8.jpg" class="gallery-img" alt="Imagem 8" data-bs-toggle="modal" data-bs-target="#imagemModal"
+        data-bs-img="images/p8.jpg">
+      <!-- adicione mais imagens aqui -->
+    </div>
+  </section>
+  <div class="modal fade" id="imagemModal" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered modal-lg">
+      <div class="modal-content bg-transparent border-0">
+        <div class="modal-body text-center">
+          <img src="" class="modal-img" alt="Imagem ampliada">
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Rodapé -->
+
+  <!-- Script do Bootstrap 5.3 -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.bundle.min.js"></script>
+  <script>
+    const imagemModal = document.getElementById('imagemModal');
+    imagemModal.addEventListener('show.bs.modal', event => {
+      const img = event.relatedTarget;
+      const src = img.getAttribute('data-bs-img');
+      const modalImg = imagemModal.querySelector('.modal-img');
+      modalImg.src = src;
+    });
+  </script>
+
+  <footer class="bg-dark text-white text-center py-3">
+    <p>Trabalho desenvolvido em DSA1 - Curso de Desenvolvimento Web</p>
+    <p>© 2025 Slime Rancher - Todos os direitos reservados.</p>
+    <P>INF1FT</P>
+    <P>João Pedro De Oliveira Gomes: N° 19</P>
+    <p>João Pedro Almeida Magalhães da Silva: N° 18 </p>
+  </footer>
+
+</body>
+
+</html>
